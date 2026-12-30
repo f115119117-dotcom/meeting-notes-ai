@@ -1,0 +1,6 @@
+gradio
+openai
+python-dotenv
+zhconv
+edge-tts
+av

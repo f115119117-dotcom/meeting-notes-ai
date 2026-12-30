@@ -8,9 +8,21 @@
 
 ## Screenshots
 
-| Main screen | Meeting notes | Long recording |
-|---|---|---|
-| ![Main screen](images/screen1.png) | ![Summary and to-do table](images/screen2.png) | ![A long recording](images/screen3.png) |
+**Main screen**
+
+![Main screen](images/screen1.png)
+
+**A short recording (29 seconds):** transcript, summary and spoken summary
+
+![Notes from a short recording](images/screen2-短語音.png)
+
+**A long recording (5 minutes 7 seconds):** transcript and summary
+
+![Transcript and summary of a long recording](images/screen3-長語音(1).png)
+
+**The same long recording:** key decisions and to-do table
+
+![Decisions and to-do table](images/screen3-長語音(2).png)
 
 ## 1. The Problem and Who It Is For
 
@@ -63,7 +75,7 @@ Short recordings worked, but a recording of about 5 minutes was rejected by the 
 
 ## 4. Results
 
-- **What works well**: A short recording and a 5-minute recording can both be processed. The app produces a Traditional Chinese transcript, structured notes and a spoken summary.
+- **What works well**: A short recording and a 5-minute recording can both be processed. The app produces a Traditional Chinese transcript, structured notes and a spoken summary. From the 5-minute recording it listed 7 decisions and 6 tasks, and marked the owner and deadline as not specified.
 - **What does not work well yet, and why**: Some words can be transcribed wrongly, and the summary then repeats the mistake. Parts are cut every 60 seconds, so a word at the boundary may be split. The app does not identify who is speaking.
 - **Speed**: (Measure it: a 30-second recording takes about __ s, and a 5-minute recording takes about __ s.)
 - **What I would add next**: Cut at silent moments, identify speakers, and export the notes as a file.
@@ -85,6 +97,6 @@ You need an internet connection, a school iAI API key, and a microphone if you w
 - **Papers**: [Robust Speech Recognition via Large-Scale Weak Supervision (Whisper)](https://arxiv.org/abs/2212.04356)
 - **Documentation**: [Gradio](https://www.gradio.app/docs), [PyAV](https://pyav.org/docs/stable/), [OpenAI Python library](https://github.com/openai/openai-python)
 - **Models and services**: [School iAI](https://www.iai.nkust.edu.tw/) (Asr, Furen-large), [edge-tts](https://github.com/rany2/edge-tts), [zhconv](https://github.com/gumblex/zhconv)
-- **Data**: A made-up meeting script.
-- **Voices**: My own voice for input; a synthetic edge-tts voice for the spoken summary.
+- **Data**: The screenshots show recordings of a class explanation and of advice on a project presentation.
+- **Voices**: Real recorded speech for input; a synthetic edge-tts voice for the spoken summary.
 - **Course material**: [Term project guide](https://github.com/dr-chenglung/term-project-guide)

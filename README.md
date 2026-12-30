@@ -77,7 +77,6 @@ Short recordings worked, but a recording of about 5 minutes was rejected by the 
 
 - **What works well**: A short recording and a 5-minute recording can both be processed. The app produces a Traditional Chinese transcript, structured notes and a spoken summary. From the 5-minute recording it listed 7 decisions and 6 tasks, and marked the owner and deadline as not specified.
 - **What does not work well yet, and why**: Some words can be transcribed wrongly, and the summary then repeats the mistake. Parts are cut every 60 seconds, so a word at the boundary may be split. The app does not identify who is speaking.
-- **Speed**: (Measure it: a 30-second recording takes about __ s, and a 5-minute recording takes about __ s.)
 - **What I would add next**: Cut at silent moments, identify speakers, and export the notes as a file.
 
 ## 5. How to Run It
